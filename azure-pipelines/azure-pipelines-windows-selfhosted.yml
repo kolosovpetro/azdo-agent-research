@@ -36,24 +36,24 @@ stages:
 
                 - script: |
                     echo "Agent.BuildDirectory: $(Agent.BuildDirectory)"
-                    ls -lsa $(Agent.BuildDirectory)
+                    dir $(Agent.BuildDirectory)
                     echo "Finish print Agent.BuildDirectory"
                   displayName: 'Print Agent.BuildDirectory'
 
                 - script: |
                     echo "System.DefaultWorkingDirectory: $(System.DefaultWorkingDirectory)"
-                    ls -lsa $(System.DefaultWorkingDirectory)
+                    dir $(System.DefaultWorkingDirectory)
                     echo "Finish print System.DefaultWorkingDirectory"
                   displayName: 'Print System.DefaultWorkingDirectory'
 
                 - script: |
                     echo "Build.ArtifactStagingDirectory: $(Build.ArtifactStagingDirectory)"
-                    ls -lsa $(Build.ArtifactStagingDirectory)
+                    dir $(Build.ArtifactStagingDirectory)
                     echo "Finish print Build.ArtifactStagingDirectory"
                   displayName: 'Print Build.ArtifactStagingDirectory'
 
                 - script: |
                     echo "Common.TestResultsDirectory: $(Common.TestResultsDirectory)"
-                    ls -lsa $(Common.TestResultsDirectory)
+                    dir $(Common.TestResultsDirectory)
                     echo "Finish print Common.TestResultsDirectory"
                   displayName: 'Print Common.TestResultsDirectory'
