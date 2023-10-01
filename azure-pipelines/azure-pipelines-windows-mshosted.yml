@@ -55,16 +55,16 @@ stages:
               echo "Finish print Common.TestResultsDirectory"
             displayName: 'Print Common.TestResultsDirectory'
             
-          - checkout: self
-            fetchDepth: 0
-
-          - script: |
-              .\scripts\agent_information.ps1
-            displayName: 'Print Agent information'
-
-          - script: |
-              .\scripts\installed_programs.ps1
-            displayName: 'Print installed programs'
+#          - checkout: self
+#            fetchDepth: 0
+#
+#          - script: |
+#              .\scripts\agent_information.ps1
+#            displayName: 'Print Agent information'
+#
+#          - script: |
+#              .\scripts\installed_programs.ps1
+#            displayName: 'Print installed programs'
 
 #          - script: |
 #              echo "Pipeline.Workspace folder contents:"
