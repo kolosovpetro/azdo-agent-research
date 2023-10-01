@@ -23,7 +23,7 @@ stages:
         
         steps:
           - checkout: MoviesAPI
-            depth: 0
+            fetchDepth: 0
 
           - script: |
               echo "Agent.BuildDirectory: $(Agent.BuildDirectory)"
