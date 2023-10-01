@@ -1,8 +1,16 @@
+resources:
+  repositories:
+    - repository: MoviesAPI
+      type: github
+      endpoint: kolosovpetro
+      name: kolosovpetro/MoviesAPI
+
 trigger:
   - master
-        
-env:
-  StageName: 'Windows_SelfHosted_Agent_Research'
+
+variables:
+  - name: StageName
+    value: 'Windows_SelfHosted_Agent_Research'
 
 stages:
   - stage: ${{ env.StageName }}
@@ -14,6 +22,9 @@ stages:
           vmImage: 'ubuntu-latest'
         
         steps:
+          - checkout: MoviesAPI
+            depth: 0
+
           - script: |
               echo "Agent.BuildDirectory: $(Agent.BuildDirectory)"
               echo "Pipeline.Workspace: $(Pipeline.Workspace)"
