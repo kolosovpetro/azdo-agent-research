@@ -35,7 +35,13 @@ stages:
               echo "System.DefaultWorkingDirectory: $(System.DefaultWorkingDirectory)"
               ls -lsa $(System.DefaultWorkingDirectory)
               echo "Finish print System.DefaultWorkingDirectory"
-            displayName: Print System.DefaultWorkingDirectory
+            displayName: 'Print System.DefaultWorkingDirectory'
+            
+          - script: |
+              echo "Agent.BuildDirectory: $(Agent.BuildDirectory)"
+              ls -lsa $(Agent.BuildDirectory)
+              echo "Finish print Agent.BuildDirectory"
+            displayName: 'Print Agent.BuildDirectory'
 
 #          - script: |
 #              echo "Pipeline.Workspace folder contents:"
