@@ -9,6 +9,9 @@ trigger:
   - master
 
 variables:
+  - name: 'System.Debug'
+    value: 'true'
+
   - name: StageName
     value: 'Linux_MsHosted_Agent_Research'
 
