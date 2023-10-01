@@ -10,7 +10,7 @@ trigger:
 
 variables:
   - name: StageName
-    value: 'Windows_SelfHosted_Agent_Research'
+    value: 'Linux_MsHosted_Agent_Research'
 
 stages:
   - stage: ${{ variables.StageName }}
