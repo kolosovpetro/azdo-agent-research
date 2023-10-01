@@ -13,11 +13,11 @@ variables:
     value: 'Windows_SelfHosted_Agent_Research'
 
 stages:
-  - stage: ${{ env.StageName }}
-    displayName: ${{ env.StageName }}
+  - stage: $(StageName)
+    displayName: $(StageName)
     jobs:
-      - job: ${{ env.StageName }}
-        displayName: ${{ env.StageName }}
+      - job: $(StageName)
+        displayName: $(StageName)
         pool:
           vmImage: 'ubuntu-latest'
         
