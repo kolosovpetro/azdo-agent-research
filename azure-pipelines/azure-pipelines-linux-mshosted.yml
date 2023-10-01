@@ -9,6 +9,9 @@ trigger:
   - master
 
 variables:
+  - name: 'vmImageName'
+    value: 'ubuntu-latest'
+
   - name: 'System.Debug'
     value: 'true'
 
@@ -22,7 +25,7 @@ stages:
       - job: ${{ variables.StageName }}
         displayName: ${{ variables.StageName }}
         pool:
-          vmImage: 'ubuntu-latest'
+          vmImage: ${{ variables.vmImageName }}
         
         steps:
           - checkout: MoviesAPI
