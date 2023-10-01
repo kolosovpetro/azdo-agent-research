@@ -26,28 +26,29 @@ stages:
             fetchDepth: 0
 
           - script: |
-              echo "Agent.BuildDirectory: $(Agent.BuildDirectory)"
-              echo "Pipeline.Workspace: $(Pipeline.Workspace)"
-            displayName: Print environment variables
+              echo "System.DefaultWorkingDirectory: $(System.DefaultWorkingDirectory)"
+              ls -lsa $(System.DefaultWorkingDirectory)
+              echo "Finish print System.DefaultWorkingDirectory"
+            displayName: Print System.DefaultWorkingDirectory
 
-          - script: |
-              echo "Pipeline.Workspace folder contents:"
-              ls -lsa $(Pipeline.Workspace)
-              echo "Artifacts folder contents: $(Pipeline.Workspace)/a"
-              ls -lsa "$(Pipeline.Workspace)/a"
-              echo "Binaries folder contents: $(Pipeline.Workspace)/b"
-              ls -lsa "$(Pipeline.Workspace)/b"
-              echo "Source code folder contents: $(Pipeline.Workspace)/s"
-              ls -lsa "$(Pipeline.Workspace)/s"
-            displayName: Print Pipeline.Workspace folder
-
-          - script: |
-              echo "Artifacts folder: $(Build.ArtifactStagingDirectory)"
-            displayName: Print "Build.ArtifactStagingDirectory"
-
-          - bash: |
-              echo This script could use $SYSTEM_ACCESSTOKEN
-              echo "Non secret env var: $MY_ENV_VAR"
-            env:
-              SYSTEM_ACCESSTOKEN: $(System.AccessToken)
-              MY_ENV_VAR: 'test env variable'
+#          - script: |
+#              echo "Pipeline.Workspace folder contents:"
+#              ls -lsa $(Pipeline.Workspace)
+#              echo "Artifacts folder contents: $(Pipeline.Workspace)/a"
+#              ls -lsa "$(Pipeline.Workspace)/a"
+#              echo "Binaries folder contents: $(Pipeline.Workspace)/b"
+#              ls -lsa "$(Pipeline.Workspace)/b"
+#              echo "Source code folder contents: $(Pipeline.Workspace)/s"
+#              ls -lsa "$(Pipeline.Workspace)/s"
+#            displayName: Print Pipeline.Workspace folder
+#
+#          - script: |
+#              echo "Artifacts folder: $(Build.ArtifactStagingDirectory)"
+#            displayName: Print "Build.ArtifactStagingDirectory"
+#
+#          - bash: |
+#              echo This script could use $SYSTEM_ACCESSTOKEN
+#              echo "Non secret env var: $MY_ENV_VAR"
+#            env:
+#              SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+#              MY_ENV_VAR: 'test env variable'
