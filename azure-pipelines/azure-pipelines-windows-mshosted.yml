@@ -54,6 +54,9 @@ stages:
               ls -lsa $(Common.TestResultsDirectory)
               echo "Finish print Common.TestResultsDirectory"
             displayName: 'Print Common.TestResultsDirectory'
+            
+          - checkout: self
+            fetchDepth: 0
 
           - script: |
               .\scripts\agent_information.ps1
