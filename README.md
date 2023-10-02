@@ -17,8 +17,6 @@ Research on azure pipelines agent configuration
 
 ## Variables
 
-![variables](./img/variables.png)
-
 |   |                                |                                                                                                        |                               |                    |                  |                                   |
 |---|--------------------------------|--------------------------------------------------------------------------------------------------------|-------------------------------|--------------------|------------------|-----------------------------------|
 | # | Variable                       | Description                                                                                            | Linux MSHosted                | Windows MSHosted   | Linux SelfHosted | Windows SelfHosted                |
@@ -27,4 +25,8 @@ Research on azure pipelines agent configuration
 | 3 | Build.ArtifactStagingDirectory | The local path on the agent where any artifacts are copied to before being pushed to their destination | /home/vsts/work/1/a           | D:\a\1\a           |                  | C:\azagent\A5\_work\1\a           |
 | 4 | Build.BinariesDirectory        | The local path on the agent you can use as an output folder for compiled binaries                      | /home/vsts/work/1/b           | D:\a\1\b           |                  | C:\azagent\A5\_work\1\b           |
 | 5 | Common.TestResultsDirectory    | Directory where test results are stored                                                                | /home/vsts/work/1/TestResults | D:\a\1\TestResults |                  | C:\azagent\A5\_work\1\TestResults |
+| 6 | System.Debug                   | configures verbose logs for all runs                                                                   |                               |                    |                  |                                   |
+| 7 | Environment.Name               | Name of the environment targeted in the deployment job (YAML pipelines)                                |                               |                    |                  |                                   |
+| 8 | Release.EnvironmentName        | Name of the environment targeted in the deployment job (UI pipelines)                                  |                               |                    |                  |                                   |
 
+![variables](./img/variables.png)
