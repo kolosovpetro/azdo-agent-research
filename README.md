@@ -15,6 +15,11 @@ Research on azure pipelines agent configuration
 - https://github.com/microsoft/azure-pipelines-agent
 - https://gist.github.com/kolosovpetro/4e30443a9bd1e3303977ab86df5ae79d
 
+## File system
+
+![variables](./img/file_system.png)
+
+
 ## Variables
 
 |   |                                |                                                                                                        |                               |                    |                  |                                   |
