@@ -12,4 +12,14 @@ Research on azure pipelines agent configuration
 
 ## Variables
 
-![variables](./img/variables.png)
+[//]: # (![variables]&#40;./img/variables.png&#41;)
+
+|   |                                |                                                                                                        |                               |                    |                  |                                   |
+|---|--------------------------------|--------------------------------------------------------------------------------------------------------|-------------------------------|--------------------|------------------|-----------------------------------|
+| # | Variable                       | Description                                                                                            | Linux MSHosted                | Windows MSHosted   | Linux SelfHosted | Windows SelfHosted                |
+| 1 | Agent.BuildDirectory           | The local path on the agent where all folders for a given build pipeline are created                   | /home/vsts/work/1             | D:\a\1             |                  | C:\azagent\A5\_work\1             |
+| 2 | System.DefaultWorkingDirectory | The local path on the agent where your source code files are downloaded                                | /home/vsts/work/1/s           | D:\a\1\s           |                  | C:\azagent\A5\_work\1\s           |
+| 3 | Build.ArtifactStagingDirectory | The local path on the agent where any artifacts are copied to before being pushed to their destination | /home/vsts/work/1/a           | D:\a\1\a           |                  | C:\azagent\A5\_work\1\a           |
+| 4 | Build.BinariesDirectory        | The local path on the agent you can use as an output folder for compiled binaries                      | /home/vsts/work/1/b           | D:\a\1\b           |                  | C:\azagent\A5\_work\1\b           |
+| 5 | Common.TestResultsDirectory    | Directory where test results are stored                                                                | /home/vsts/work/1/TestResults | D:\a\1\TestResults |                  | C:\azagent\A5\_work\1\TestResults |
+
