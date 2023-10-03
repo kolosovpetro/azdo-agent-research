@@ -1,4 +1,4 @@
-﻿name: Watch runner environment variables
+﻿name: Run on hosted Windows
 
 on:
   push:
